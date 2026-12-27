@@ -1,0 +1,313 @@
+header img{width: 250px;}
+header{padding: 25px;
+    display: flex;
+    align-items: center;
+}
+nav{display: flex;
+    margin-left: auto;
+    gap: 40px;
+}
+.donate-btn{
+    background-color: gold;
+    margin-left: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    color: black;
+}
+nav a{text-decoration: none;
+      font-weight: bold;
+      color: darkgreen;
+      font-size: 16px;
+}
+
+.hero{
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.5)),
+     url("hero-children.png");
+    background-size: cover;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+
+.hero-text{
+    max-width: 550px;
+    margin-left: 100px;
+}
+
+.hero h1{
+    font-size: 44px;
+    font-weight: bold;
+    color: white;
+    line-height: 1.3;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.hero p {
+     font-size: 24px;
+     font-weight: bold;
+     color: #E6D5A8;
+     line-height: 1.8;
+}
+
+.hero h1 .gold-text {
+    color: gold;
+}
+
+
+.vision {
+    padding: 80px 100px;
+    background-color: white;
+    text-align: center;
+}
+
+.vision h2 { 
+    font-size: 36px;
+    color: darkgreen;
+    margin-bottom: 20px;
+
+}
+
+.vision p { 
+    font-size: 20px;
+    color: #444444;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+.about-intro {
+    background-color: darkgreen;
+    padding: 80px 100px;
+    text-align: center;
+}
+
+.about-intro h1 {
+    font-size: 46px;
+    color: white;
+    margin-bottom: 20px;
+}  
+
+.about-intro p {
+    font-size: 22px;
+    color: #E6D5A8;
+    line-height: 1.6;
+
+
+} 
+
+body { 
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.about-intro {
+      background-image: linear-gradient(to right, darkgreen 35% ,rgba(0,100,0,0.5)),
+      url(about-child.png);
+      background-size: cover;
+      background-position: right center;
+      height: 260px;     
+      display: flex;
+      align-items: center;
+      padding: 20px 50px;
+
+
+}
+
+
+.about-text {
+    width: 50%;
+}
+
+.about-image {
+    width: 40%;
+}
+
+.about-image{
+    width: 40%;
+    border-radius: 10px;
+}
+
+.Who-we-are{
+    background-color: #527D24;
+    width: 65%;
+    max-width: 700px;
+     min-height: 420px;
+    margin: 50px 0px 50px 70px;
+    padding: 50px;
+    border-radius: 25px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+
+.Who-we-are h4{
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+
+.Who-we-are h4::after{
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background-color: #D8BD70;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+
+.Who-we-are p {
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.9;
+    max-width: 900px;
+    margin: 25px 0 0 0;
+    
+}
+
+
+.Who-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+
+.Who-icon{
+    background-color: #789D4A;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.Who-heading h4 {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.9;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+
+.Our-story { 
+    padding: 60px 20px;
+    font-style: italic;
+
+    
+
+}
+
+
+.mum-photo {
+    width: 380px;
+    max-width: 85%;
+    margin: 30px 0  40px  70px;
+    border: 18px solid #F5EBDD;
+    box-sizing: border-box;
+    
+}
+
+
+.mum-photo img {
+    width: 100%;
+    display: block;
+    height: auto;
+
+
+}
+ 
+
+.mum-photo::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -20px;
+    right: -20px;
+    border-radius: 12px;
+}
+
+
+.Our-story h2 {
+    width: 380px;
+    max-width: 85%;
+    margin: 0 0 0 70px;
+    color: #172B50;
+    font-size: 26px;
+    line-height: 1.4;
+}
+
+
+.story-heading {
+    text-align: center;
+    color: #172B50;
+    font-size: 38px;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 100px;
+    margin-bottom: 40px;
+    
+
+}   
+
+
+.story-heading img{ 
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+
+
+.memory-heading {
+    text-align: center;
+    color: red;
+    font-size: 30px;
+    margin: 35px 0 0 0;
+}
+
+
+
+.story-section {
+    background-color: #FFFBE6;
+    padding: 60px 50px;
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 0;
+}
+
+
+.story-content p { 
+    color: #333333;
+    font-size: 20px;
+    line-height: 1.9;
+    text-align: center;
+    margin-bottom: 35px;
+    max-width: 950px;
+    font-style: italic;
+}
+
+.story-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
