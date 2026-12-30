@@ -311,3 +311,190 @@ body {
     max-width: 850px;
     margin: 0 auto;
 }
+
+
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 15px 10px;
+        box-sizing: border-box;
+    }
+
+    header img {
+        flex: 0 0 100%;
+        width: 110px;
+        max-width: 35%;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    nav {
+        width: 100%;
+        margin-left: auto;
+        margin-top: 0;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 12px;
+        flex-wrap: nowrap;
+        order: 2;
+    }
+
+    nav a {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .donate-btn {
+        order: 3;
+        margin-left: 10px;
+        padding: 7px 10px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    /* HOMEPAGE HERO */
+    .hero {
+        width: 100vw;
+        max-width: 100%;
+        min-height: 520px;
+        height: auto;
+        margin-left: calc(50% - 50vw);
+        padding: 40px 20px;
+        box-sizing: border-box;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+    }
+
+    .hero-text {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    /* VISION */
+    .vision {
+        padding: 45px 20px;
+        box-sizing: border-box;
+    }
+
+    .vision h2 {
+        font-size: 28px;
+    }
+
+    .vision p {
+        font-size: 17px;
+    }
+
+    /* ABOUT INTRO */
+    .about-intro {
+        width: 100%;
+        height: auto;
+        min-height: 260px;
+        padding: 35px 20px;
+        box-sizing: border-box;
+        background-position: center;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .about-intro h1 {
+        font-size: 32px;
+    }
+
+    .about-intro p {
+        font-size: 17px;
+    }
+
+    .about-image {
+        width: 100%;
+        height: auto;
+    }
+
+    /* WHO WE ARE */
+    .Who-we-are {
+        width: calc(100% - 30px);
+        margin: 30px auto;
+        padding: 30px 22px;
+        min-height: auto;
+    }
+
+    .Who-we-are p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    /* OUR STORY */
+    .Our-story {
+        padding: 35px 15px;
+        box-sizing: border-box;
+    }
+
+    .mum-photo {
+        width: 100%;
+        max-width: 380px;
+        margin: 25px auto;
+    }
+
+    .Our-story h2 {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 24px;
+    }
+
+    .story-heading {
+        font-size: 28px;
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .story-heading img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .memory-heading {
+        font-size: 24px;
+    }
+
+    .story-section {
+        padding: 40px 18px;
+    }
+
+    .story-content p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+}
